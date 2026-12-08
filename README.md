@@ -4,7 +4,7 @@ This repository contains my Java programming journey, including Java fundamental
 
 ## 📌 Projects
 
-### Banking System
+## 1. Banking System
 A console-based banking application developed using Java.
 
 **Features:**
@@ -34,3 +34,21 @@ A console-based banking application developed using Java.
 
 ## 🎯 Goal
 To improve my Java programming, problem-solving, and DSA skills through consistent practice and projects.
+
+
+## 2. Library Management System
+
+### Features
+- Add books
+- Register members
+- Display books and members
+- Issue books
+- Return books
+- Track book availability
+
+### Concepts Used
+- OOP
+- Encapsulation
+- ArrayList
+- HashMap
+- Scanner
