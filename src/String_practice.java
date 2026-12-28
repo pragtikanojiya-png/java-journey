@@ -1,4 +1,56 @@
-package PACKAGE_NAME;
+
+/*
+import java.util.Scanner;
 
 public class String_practice {
-}
+
+        public static void main(String[] args) {
+
+            Scanner sc = new Scanner(System.in);
+
+            System.out.print("Enter a word: ");
+            String str = sc.nextLine();
+
+            StringBuilder sb = new StringBuilder(str);
+
+            String reversed = sb.reverse().toString();
+
+            if (str.equalsIgnoreCase(reversed)) {
+                System.out.println("Palindrome");
+            } else {
+                System.out.println("Not Palindrome");
+            }
+
+            sc.close();
+        }
+    }
+*/
+
+import java.util.Scanner;
+public class String_practice {
+    public static void main(String[] args) {
+
+
+                Scanner sc = new Scanner(System.in);
+
+                System.out.print("Enter a string: ");
+                String str = sc.nextLine();
+
+                int count = 0;
+
+                for (int i = 0; i < str.length(); i++) {
+
+                    char ch = Character.toLowerCase(str.charAt(i));
+
+                    if (ch == 'a' || ch == 'e' || ch == 'i' ||
+                            ch == 'o' || ch == 'u') {
+
+                        count++;
+                    }
+                }
+
+                System.out.println("Total vowels: " + count);
+
+                sc.close();
+            }
+        }
