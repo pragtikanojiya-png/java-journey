@@ -53,6 +53,32 @@ A menu-driven console application developed using Java to manage books and libra
 
 ---
 
+### 3. ✅ To-Do CLI Application
+
+A menu-driven command-line task management application developed using Java. It allows users to manage daily tasks and store them in a file so that task data remains available after restarting the application.
+
+**Features:**
+- Add new tasks
+- Display all tasks
+- Mark tasks as completed
+- Delete tasks
+- Assign unique task IDs
+- Save tasks using File Handling
+- Load previously saved tasks when the application restarts
+
+**Technologies & Concepts:**
+- Java
+- Object-Oriented Programming (OOP)
+- ArrayList
+- Classes and Objects
+- File I/O
+- BufferedReader and BufferedWriter
+- Exception Handling
+- Scanner
+- Loops and Conditional Statements
+
+---
+
 ## 📖 Concepts Practiced
 
 - Java Fundamentals
@@ -60,13 +86,19 @@ A menu-driven console application developed using Java to manage books and libra
 - Constructors
 - Encapsulation
 - Inheritance and Polymorphism
-- Interfaces
+- Interfaces and Abstract Classes
 - Exception Handling
+- Multithreading
+- ExecutorService and Future
+- File Handling (File I/O)
 - Arrays and Strings
 - Collections Framework
 - ArrayList, LinkedList and Vector
 - HashMap, HashSet and TreeSet
 - Comparable and Comparator
+- Java 8 Features
+- Lambda Expressions and Streams
+- Maven and Dependencies
 - Data Structures and Algorithms
 - Problem Solving
 
